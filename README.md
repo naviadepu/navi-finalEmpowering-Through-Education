@@ -1,6 +1,6 @@
-# Empowerment Through Education 🌸
+# Empowerment Through Education 
 
-A small advocacy site by VAdepu & MBailey, focused on **education**, **gender equality**, and **peace, justice & strong institutions** — with a spotlight on the USA and Jamaica. 📚
+A small advocacy site focused on **education**, **gender equality**, and **peace, justice & strong institutions** — with a spotlight on the USA and Jamaica. 📚
 
 The site educates and offers resources on global issues, advocating for individuals in challenging environments so everyone is seen, heard, and supported in their journey toward success.
 
